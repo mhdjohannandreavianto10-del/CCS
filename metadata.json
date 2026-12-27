@@ -1,0 +1,8 @@
+{
+  "name": "SUNLINE",
+  "description": "Sun-drenched open-world coastal action game with touch driving, exotic cars, speedboats, police chases, street missions, and a sunset radio soundtrack.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
